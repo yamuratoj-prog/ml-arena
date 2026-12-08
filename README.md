@@ -94,6 +94,4 @@ ml-arena/
 3. Для категориальных признаков добавьте `ColumnTransformer` с `OneHotEncoder`
    в `make_pipeline()`.
 
-## Лицензия
 
-MIT, см. файл LICENSE.
